@@ -1,3 +1,5 @@
+
+![image](https://github.com/ThatOneUnoriginal/DevForum-Condensed/assets/70731807/760130d6-4752-42c1-9b3e-12cb24bf34b4)
 # Welcome to the DevForum Condensed wiki
 Welcome to the DevForum Condensed Wiki! This Wiki contains help topics for using the DevForum Condensed User Theme and how to use it to its full potential, as well as addressing any common problems or other information.
 
