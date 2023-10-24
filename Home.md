@@ -8,8 +8,8 @@ Welcome to the DevForum Condensed Wiki! This Wiki contains help topics for using
 * [How to Update](https://github.com/ThatOneUnoriginal/DevForum-Condensed/wiki/Installation,-Updating,-Disabling,-and-Uninstalling#installation)
 * [How to Disable or Remove](https://github.com/ThatOneUnoriginal/DevForum-Condensed/wiki/Installation,-Updating,-Disabling,-and-Uninstalling#installation)
 * [How to Change Variables](https://github.com/ThatOneUnoriginal/DevForum-Condensed/wiki/Variables)
-* How to Import Custom Fonts
+* [How to Import Custom Fonts](https://github.com/ThatOneUnoriginal/DevForum-Condensed/wiki/Changing-and-Importing-Fonts)
 
 ## Features
 * [Ability to Modify Theme Slightly with Variables](https://github.com/ThatOneUnoriginal/DevForum-Condensed/wiki/Variables)
-* Ability to Add Custom Fonts
+* [Ability to Add Custom Fonts](https://github.com/ThatOneUnoriginal/DevForum-Condensed/wiki/Changing-and-Importing-Fonts)
