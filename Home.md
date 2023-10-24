@@ -8,5 +8,5 @@ Welcome to the DevForum Condensed Wiki! This Wiki contains help topics for using
 * How to Import Custom Fonts
 
 ## Features
-* Ability to Modify Themes Slightly with Variables
+* Ability to Modify Theme Slightly with Variables
 * Ability to Add Custom Fonts
