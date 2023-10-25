@@ -56,3 +56,6 @@ Depending on the service you're using to get the fonts from, you'll have to fetc
 **Font Library:** https://<span></span>fontlibrary.org//face/**font-name** (ex: https://fontlibrary.org//face/archivo-narrow)<br>
 
 Once you've grabbed this, click the extension and click the Pencil Icon, this'll open a new tab with the Source Code of the Stylus Theme. Scroll down until you see the ``@import`` for the Public Sans and Open Dyslexic fonts. Create a new like between this and ``:root``. Then, type ``@import url('[Link Here]');`` After you've done this, go to the Variables section, go to ``Font Type`` and swap the name with the one you're changing it to.
+
+> [!NOTE]
+> Whenever you update, Stylus will **overwrite** any local edits made to the Stylus theme, so if you have installed/inserted fonts through this method, save the imports you added somewhere else and add them back in once you've updated! Otherwise they wont appear.
