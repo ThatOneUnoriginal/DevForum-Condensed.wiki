@@ -3,8 +3,6 @@
 Install the Stylus extension for [Firefox](https://addons.mozilla.org/firefox/addon/styl-us/) or [Chrome/Chromium Based Browsers](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne). Similar extensions may work as well, but I am not putting any guarantee that they will work (in some or any capacity), so I'd recommend just sticking with Stylus.
 
 ## Installing through UserStyles.World
-You can find the DevForum Condensed Theme on UserStyles.World by going [here](https://userstyles.world/style/12599/devforum-condensed). On this page, scroll down until you see a "Install" button. Once clicked it will direct you to the Stylus sytle installation screen, on this simply click the "Install style" button.
-
 This Stylus theme can be found on the UserStyles.World website. To install through this method, go [here](https://userstyles.world/style/12599/devforum-condensed) to go to the UserStyles.World page for DevForum Condensed. After passing the Style name and Thumbnail, click the "Install" button on the right side. This'll open up Stylus in a new tab, during this process if you already know which [Variables](https://github.com/ThatOneUnoriginal/DevForum-Condensed/wiki/Variables) you want to change, once your ready click the "Install Style"
 
 ## Installing from the .css
